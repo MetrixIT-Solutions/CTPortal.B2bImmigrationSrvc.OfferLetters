@@ -17,7 +17,7 @@ const s3Client = new S3Client({
   region: config.awsRegion,
   credentials: {
     accessKeyId: config.awsAccessKey,
-    secretAccessKey: config.awsSecretKey,
+    secretAccessKey: process.env[config.awsSecretKey],
   },
 });
 
