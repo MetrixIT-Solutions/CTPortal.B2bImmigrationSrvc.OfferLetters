@@ -1,0 +1,26 @@
+{
+    "appName": "CT(Candidates Tracking) Portal Partners - B2B Partners Offer Letters API Service",
+    "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Aug 2024",
+    "mySalt": "90889ff4575280f5af56c1ca1aab4ae7",
+    "mySaltLen": 32,
+
+    "logName": "ctpB2bOfferLettersApiLogger",
+    "logFilesPath": "logs/ctpb2bofrltrs.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "mobSsnExprType": "days",
+    "mobSsnExpr": 90,
+    "webSsnExprType": "days",
+    "webSsnExpr": 8,
+    "otpSsnExprType": "minutes",
+    "otpSsnExpr": 10,
+
+    "chars": "abcdefghijklmnopqrstuvwxyz",
+
+    "collB2bOfferLetters": "b2b_eu_ofrltrs",
+    "collB2bOfferLettersClsd": "b2b_eu_ofrltrs_clsd",
+    "collB2bOfferLettersLcs": "b2b_eu_ofrltrs_lcs",
+    "collB2bOfferLettersStsLcs": "b2b_eu_ofrltrs_stslcs",
+    "collB2bOfferLettersFollowups": "b2b_eu_ofrltrs_flwups"
+}

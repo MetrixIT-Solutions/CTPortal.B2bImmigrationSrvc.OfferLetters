@@ -1,0 +1,22 @@
+{
+  "appName": "CT(Candidates Tracking) Portal Partners - B2B Partners Offer Letters API Service",
+  "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by SkillworksIT <contact@skillworksit.com>, Aug 2024",
+
+  "uType": "B2B User",
+
+  "errMsgs": {
+    "invFld": "Offer Letter failed",
+    "invSucs": "Offer Letter sent successfully",
+    "reInvMsg": "Already Offer Letter sent to this mail. Still you want to send, click on Re-Invite"
+  },
+  "openStatus": "Open",
+  "uniq": {
+    "olErr": "Account already exists with this Offer Letter",
+    "olcNumErr": "Account already exists with this Offer Letter Case Number",
+    "emErr": "Account already exists with this Email"
+  },
+  "utApp": "App",
+  "utech": "Tech",
+  "utm": "Management",
+  "sa": "Super Admin"
+}
